@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DENIZLI HOME - cart</title>
+</head>
+<style>
+
+.buy-section{
+    width:100%;
+    padding:80px 10%;
+    background:#f5f5f5;
+}
+
+.buy-container{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.product-image img{
+    width:100%;
+    border-radius:15px;
+    object-fit:cover;
+}
+
+.product-info h1{
+    font-size:42px;
+    margin-bottom:20px;
+    color:#111;
+}
+
+.description{
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+    margin-bottom:25px;
+}
+
+.price{
+    font-size:38px;
+    color:#d62828;
+    font-weight:bold;
+    margin-bottom:30px;
+}
+
+.buttons{
+    display:flex;
+    gap:20px;
+}
+
+.cart-btn,
+.buy-btn{
+    padding:15px 35px;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.cart-btn{
+    background:#111;
+    color:#fff;
+}
+
+.cart-btn:hover{
+    background:#333;
+}
+
+.buy-btn{
+    background:#d62828;
+    color:#fff;
+}
+
+.buy-btn:hover{
+    background:#b71c1c;
+}
+
+@media(max-width:768px){
+
+    .buy-container{
+        grid-template-columns:1fr;
+    }
+
+    .product-info h1{
+        font-size:32px;
+    }
+
+    .buttons{
+        flex-direction:column;
+    }
+
+}
+
+</style>
+<body>
+  <section class="buy-section">
+
+    <div class="buy-container">
+
+        <div class="product-image">
+            <img src="atirgul.jpg" alt="">
+        </div>
+
+        <div class="product-info">
+
+            <h1>Atirgul sochiq</h1>
+
+            <p class="description">
+                Yumshoq, sifatli va suvni yaxshi shimadigan premium sochiq.
+                Kundalik foydalanish uchun ideal tanlov.
+            </p>
+
+            <div class="price">200 000 so'm</div>
+
+            <div class="buttons">
+              <a href="buy.html">
+                <button class="buy-btn">
+                    Sotib olish
+                </button>
+              </a>
+                
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+</body>
+</html>

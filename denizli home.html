@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DENIZLI HOME</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+        }
+
+        /* HEADER */
+
+        header {
+            width: 100%;
+            background: #fff;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            color: #111;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin-left: 25px;
+            font-size: 16px;
+            transition: .3s;
+        }
+
+        nav a:hover {
+            color: #d62828;
+        }
+
+        /* HERO */
+
+        .hero {
+            width: 100%;
+            height: 450px;
+            background: url('https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=1400&auto=format&fit=crop') center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-text {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 40px;
+            border-radius: 10px;
+            text-align: center;
+            color: #fff;
+        }
+
+        .hero-text h1 {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+        }
+
+        .user-icon {
+            margin-left: 20px;
+            font-size: 20px;
+            color: #111;
+            text-decoration: none;
+            transition: .3s;
+        }
+
+        .user-icon:hover {
+            color: #d62828;
+        }
+
+        /* PRODUCTS */
+
+        .container {
+            width: 90%;
+            max-width: 1300px;
+            margin: auto;
+            padding: 60px 0;
+        }
+
+        .section-title {
+            font-size: 36px;
+            margin-bottom: 40px;
+            text-align: center;
+            color: #111;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 20px;
+        }
+
+        .product-title {
+            font-size: 22px;
+            margin-bottom: 10px;
+            color: #111;
+        }
+
+        .product-price {
+            color: #d62828;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 13px;
+            text-align: center;
+            background: #111;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: .3s;
+        }
+
+        .btn:hover {
+            background: #d62828;
+        }
+
+        .about {
+            width: 100%;
+            padding: 80px 10%;
+            background: #fff;
+        }
+
+        .about-container {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .about-text h2 {
+            font-size: 42px;
+            margin-bottom: 30px;
+            color: #111;
+            position: relative;
+        }
+
+        .about-text h2::after {
+            content: '';
+            width: 100px;
+            height: 4px;
+            background: #d62828;
+            position: absolute;
+            left: 0;
+            bottom: -10px;
+        }
+
+        .about-text p {
+            font-size: 18px;
+            line-height: 1.9;
+            color: #555;
+            margin-bottom: 25px;
+            text-align: justify;
+        }
+
+        @media(max-width:768px) {
+
+            .about {
+                padding: 60px 7%;
+            }
+
+            .about-text h2 {
+                font-size: 32px;
+            }
+
+            .about-text p {
+                font-size: 16px;
+            }
+
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #111;
+            color: #fff;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+        }
+
+        @media(max-width:768px) {
+
+            .hero-text h1 {
+                font-size: 34px;
+            }
+
+            nav {
+                display: none;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">DENIZLI HOME</div>
+
+        <nav>
+            <a href="#hero">Bosh sahifa</a>
+            <a href="#products">Sochiqlar</a>
+            <a href="#about">About</a>
+            <a href="#contact">Aloqa</a>
+            <a href="profile.html" class="user-icon">
+                <i class="fa-solid fa-user"></i>
+            </a>
+        </nav>
+        <button onclick="menu.classList.toggle('hidden')" class="md:hidden text-xl">
+            ☰
+        </button>
+
+        </div>
+
+        <!-- mobile menu -->
+
+        <div id="menu" class="hidden md:hidden px-4 pb-4 space-y-2 text-sm">
+            <a href="#hero" class="block">Home</a>
+            <a href="#shop" class="block">Shop</a>
+            <a href="#about" class="block">About</a>
+            <a href="#contact" class="block">Contact</a>
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+            </a>
+        </div>
+        </nav>
+    </header>
+
+
+
+
+    <section id="hero" class="hero">
+
+        <div class="hero-text">
+            <h1>Premium Sochiqlar</h1>
+            <p>Yuqori sifatli va zamonaviy Denizli mahsulotlari</p>
+        </div>
+
+    </section>
+
+    <div id="products" class="container">
+
+        <h2 class="section-title">Mashhur Mahsulotlar</h2>
+
+        <div class="products">
+
+            <div class="card">
+
+                <img src="./luis vuiton.jpg">
+
+                <div class="card-body">
+
+                    <h3 class="product-title">luis vuiton</h3>
+
+                    <div class="product-price">250 000 so'm</div>
+
+                    <a href="./cart.html" class="btn">Sotib olish</a>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="./Bargli sochiq.jpg">
+
+                <div class="card-body">
+
+                    <h3 class="product-title">Bargli sochiq</h3>
+
+                    <div class="product-price">100 000 so'm</div>
+
+                    <a href="./cart.html" class="btn">Sotib olish</a>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="./Afrodita sochiq.jpg">
+
+                <div class="card-body">
+
+                    <h3 class="product-title">Afrodita sochiq</h3>
+
+                    <div class="product-price">150 000 so'm</div>
+
+                    <a href="./cart.html" class="btn">Sotib olish</a>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="./atirgul.jpg">
+
+                <div class="card-body">
+
+                    <h3 class="product-title">atirgul sochiq</h3>
+
+                    <div class="product-price">200 000 so'm</div>
+
+                    <a href="./cart.html" class="btn">Sotib olish</a>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <section class="about">
+
+        <div class="about-container">
+
+            <div class="about-text">
+
+                <h2>Biz Haqimizda</h2>
+
+                <p>
+                    DENIZLI HOME — yuqori sifatli textile mahsulotlari va zamonaviy uy jihozlarini taqdim etuvchi
+                    internet do'kon hisoblanadi. Bizning asosiy maqsadimiz har bir mijozga qulaylik, sifat va ishonchni
+                    bir joyda taqdim etishdir. Yillar davomida textile sanoatidagi tajribamiz orqali mijozlarimiz uchun
+                    eng yaxshi mahsulotlarni tanlab kelmoqdamiz.
+                </p>
+
+                <p>
+                    Bizning kolleksiyamizda premium sochiqlar, hammom uchun aksessuarlar, oshxona textile mahsulotlari,
+                    yotoqxona jihozlari va kundalik foydalanish uchun kerak bo'ladigan ko'plab mahsulotlar mavjud. Har
+                    bir mahsulot zamonaviy dizayn, sifatli mato va uzoq muddat foydalanishga mo'ljallangan holda ishlab
+                    chiqariladi.
+                </p>
+
+                <p>
+                    DENIZLI HOME mijozlar talabini doimo birinchi o'ringa qo'yadi. Shu sababli biz mahsulotlarimizni
+                    tanlashda sifat nazorati, qulaylik va estetik ko'rinishga alohida e'tibor qaratamiz. Bizning
+                    sochiqlarimiz yumshoqligi, suvni yaxshi shimishi va rangining uzoq vaqt saqlanishi bilan ajralib
+                    turadi.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="Contact" class="py-16 text-center px-4">
+        <h2 class="text-xl mb-4">Email qoldiring</h2>
+        <div class="flex flex-col sm:flex-row max-w-md mx-auto gap-2">
+            <input class="flex-1 border px-4 py-2 rounded" placeholder="Email">
+            <button class="bg-black text-white px-4 py-2 rounded">
+                Yuborish
+            </button>
+        </div>
+    </section>
+
+    <footer>
+
+        © 2026 DENIZLI HOME | Barcha huquqlar himoyalangan
+
+    </footer>
+
+</body>
+
+</html>

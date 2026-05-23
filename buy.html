@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DENIZLI HOME - To'lov</title>
+</head>
+<body>
+    <section class="checkout">
+
+    <div class="box">
+
+        <h2>To'lov va Buyurtma</h2>
+
+        <!-- PRODUCT -->
+        <div class="product">
+            <p>Atirgul sochiq</p>
+            <b>200 000 so'm</b>
+        </div>
+
+        <!-- LOCATION -->
+        <label> Yetkazib berish manzili</label>
+        <select id="location">
+            <option value="">Tanlang</option>
+            <option value="Toshkent">Toshkent</option>
+            <option value="Samarqand">Samarqand</option>
+            <option value="Buxoro">Buxoro</option>
+            <option value="Andijon">Andijon</option>
+        </select>
+
+        <!-- CARD -->
+        <label>💳 Karta raqam</label>
+        <input type="number" id="card" placeholder="1234 5678 9012 3456" maxlength="16">
+
+        <div class="row">
+            <input type="number" placeholder="MM/YY" maxlength="4">
+            <input type="number" placeholder="CVV" maxlength="3">
+        </div>
+
+        <button onclick="pay()">To'lov qilish</button>
+        <a href="./denizli home.html">
+            <button>Orqaga qaytish</button>
+        </a>
+
+    </div>
+
+</section>
+
+<style>
+
+body{
+    font-family:Arial;
+    background:#f5f5f5;
+}
+
+.checkout{
+    padding:80px 10%;
+}
+
+.box{
+    max-width:500px;
+    margin:auto;
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.product{
+    background:#f1f1f1;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:20px;
+    display:flex;
+    justify-content:space-between;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+input, select{
+    width:100%;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    outline:none;
+}
+
+.row{
+    display:flex;
+    gap:10px;
+    margin-top:10px;
+}
+
+button{
+    width:100%;
+    margin-top:20px;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#0a66c2;
+    color:#fff;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#084a8a;
+}
+
+</style>
+
+<script>
+
+function pay(){
+
+    let location = document.getElementById("location").value;
+    let card = document.getElementById("card").value;
+
+    if(location === "" || card === ""){
+        alert("Iltimos barcha ma'lumotlarni to'ldiring!");
+        return;
+    }
+
+    if(card.length < 16){
+        alert("Karta raqam noto'g'ri!");
+        return;
+    }
+
+    alert("To'lov muvaffaqiyatli amalga oshirildi! 🚀\nBuyurtma: " + location);
+
+}
+
+</script>
+</body>
+</html>
